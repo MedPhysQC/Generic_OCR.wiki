@@ -1,15 +1,18 @@
 # QC Generic OCR Module
-## Abstract
+## Summary
 This module uses OCR to extract text from images of any modality. There is no specific analysis in this module; it just extract the text in a given boundary box, and optionally removes a prefix and suffix before converting it to the specified type of data.
 
 ## Status
 Released.
 
 ## Dependencies
-### system
-* tesseract
+### Packages (apt/yum)
 
-### pip
+* tesseract-ocr
+* tesseract-ocr-eng
+
+### Packages (pip)
+
 * pillow
 * numpy
 * pydicom
